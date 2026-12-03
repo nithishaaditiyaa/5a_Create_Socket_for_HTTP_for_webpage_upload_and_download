@@ -75,6 +75,13 @@ s.close()
 ```
 ## OUTPUT: 
 
+# Server.py :
+
+<img width="1152" height="182" alt="image" src="https://github.com/user-attachments/assets/88c1971f-34d8-4d40-a773-84c1679618e4" />
+
+# CLient.py :
+
+![Uploading image.png…]()
 
 ## Result: 
 
