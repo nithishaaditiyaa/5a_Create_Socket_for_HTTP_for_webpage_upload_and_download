@@ -81,7 +81,8 @@ s.close()
 
 # CLient.py :
 
-![Uploading image.png…]()
+<img width="1145" height="127" alt="image" src="https://github.com/user-attachments/assets/0cb3c3fb-058b-4eb6-abb0-3759bd60bcb1" />
+
 
 ## Result: 
 
